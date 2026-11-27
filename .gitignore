@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Vector database
+chroma_db/
+*.sqlite3
+
+# Backup files
+*.backup*
+*.bak
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded documents
+*.pdf
+
+# Logs
+*.log
