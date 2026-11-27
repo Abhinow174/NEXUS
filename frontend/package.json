@@ -12,6 +12,7 @@
   "dependencies": {
     "@fontsource/geist": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
+    "@gradio/client": "^2.8.0",
     "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.21.1",
     "framer-motion": "^14.14.0",
